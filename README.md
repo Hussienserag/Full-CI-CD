@@ -166,15 +166,3 @@ Includes:
 - Deploys app on EKS cluster using ArgoCD
 
 📄 [ArgoCD README →](./ArgoCD/README.md)
-
-
----
-## 👨‍💻 Author
-
-**Sherif Shaban**  
-Cloud DevOps Engineer  
-
-## 📬 Contact
-
-- [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?logo=linkedin)](https://www.linkedin.com/in/sherif127)  
-- 📧 sherifshabanpp00@gmail.com
